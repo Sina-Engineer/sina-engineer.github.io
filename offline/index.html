@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <title>Offline · Sina.Engineer</title>
+  <script>
+    // Workbox serves this shell at the requested navigation URL. Derive only
+    // its public language route, never store the URL or read form/query data.
+    const root = document.documentElement;
+    const persian = /^\/(?:blog\/fa|privacy\/fa)(?:\/|$)/.test(location.pathname);
+    root.lang = persian ? 'fa' : 'en';
+    root.dir = persian ? 'rtl' : 'ltr';
+    root.dataset.locale = root.lang;
+    if (persian) document.title = 'اتصال برقرار نیست · Sina.Engineer';
+    if (/^\/offline(?:\/|\/index\.html)?$/.test(location.pathname)) root.dataset.direct = '';
+    try {
+      const theme = localStorage.getItem('sina-theme');
+      if (theme === 'light' || theme === 'dark') root.dataset.theme = theme;
+    } catch { /* The system color scheme works without storage. */ }
+  </script>
+  <style>
+    :root{color-scheme:light;--bg:#f3f3f3;--ink:#191919;--copy:#454341;--action:#a1002e;font:100%/1.6 system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+    @media(prefers-color-scheme:dark){:root:not([data-theme]){color-scheme:dark;--bg:#1d1d1d;--ink:#f2f1ee;--copy:#d0ccc6;--action:#ff8aa7}}
+    :root[data-theme="dark"]{color-scheme:dark;--bg:#1d1d1d;--ink:#f2f1ee;--copy:#d0ccc6;--action:#ff8aa7}
+    *,*::before,*::after{box-sizing:border-box}
+    body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:1.75rem;padding-top:max(1.75rem,env(safe-area-inset-top));padding-right:max(1.75rem,env(safe-area-inset-right));padding-bottom:max(1.75rem,env(safe-area-inset-bottom));padding-left:max(1.75rem,env(safe-area-inset-left))}
+    main{max-inline-size:28rem;min-inline-size:0}
+    h1{font-size:clamp(1.65rem,5vw,2.4rem);font-weight:500;line-height:1.4;margin-block:.8rem .5rem;overflow-wrap:anywhere}
+    p{font-size:.95rem;margin-block:.6rem;line-height:1.75;color:var(--copy)}
+    [lang="fa"]{font-family:Tahoma,Arial,system-ui,sans-serif;line-height:1.85}
+    .actions{display:flex;flex-wrap:wrap;column-gap:1.2rem;align-items:center;margin-block:.4rem 0}
+    a{display:inline-flex;align-items:center;min-block-size:44px;color:var(--ink);font-size:.9rem;text-underline-offset:.2em;overflow-wrap:anywhere}
+    a[data-retry]{color:var(--action);font-weight:600}
+    a:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:4px}
+    .seal{inline-size:2rem;block-size:2rem;background:#b90030;border-radius:50%}
+    :root[data-locale="en"] .fa,:root[data-locale="fa"] .en,:root[data-direct] [data-retry]{display:none}
+    :root:not([data-locale]) .fa{border-block-start:1px solid currentColor;margin-block-start:1.25rem;padding-block-start:.5rem}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="seal" aria-hidden="true"></div>
+    <section class="en" lang="en" dir="ltr">
+      <h1>You're offline.</h1>
+      <p>Reconnect to read the site, view comments or send a form. For your privacy, submissions are not saved or queued offline.</p>
+      <p class="actions"><a href="" data-retry>Try again</a><a href="/">Return to Sina.Engineer</a></p>
+    </section>
+    <section class="fa" lang="fa" dir="rtl">
+      <h1>اتصال برقرار نیست.</h1>
+      <p>برای خواندن نوشته‌ها، دیدن دیدگاه‌ها یا ارسال فرم دوباره متصل شوید. برای حفظ حریم خصوصی، فرم‌ها در حالت آفلاین ذخیره یا در صف ارسال قرار نمی‌گیرند.</p>
+      <p class="actions"><a href="" data-retry>تلاش دوباره</a><a href="/blog/fa/">بازگشت به وبلاگ فارسی</a></p>
+    </section>
+  </main>
+  <script>
+    // A native link is useful without JS. Reload explicitly when available
+    // so the attempted URL (including a fragment) and history are preserved.
+    for (const link of document.querySelectorAll('[data-retry]')) {
+      link.addEventListener('click', event => {
+        if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        location.reload();
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,506 @@
+# Sina.engineer
+
+> Sina Lou — software engineering, martial arts, and thoughtful design.
+
+---
+
+# Modeling Earthquake Insurance Coverage Under Uncertainty
+
+Source: https://sina.engineer/blog/earthquake-insurance-risk/
+
+Using scenario modeling and interpretable machine learning to explore financial resilience, household coverage and policy decisions.
+
+My recent research explored whether natural-disaster insurance mechanisms can withstand earthquake risk while providing adequate household protection. The study was published in conference proceedings, and the findings were selected for a panel presentation.
+
+The work brought together probabilistic catastrophe modeling, system dynamics and exploratory modeling with interpretable machine learning.
+
+## The research question
+
+The insurer's financial resilience and the household's protection are connected but distinct. A fund can remain financially solvent because its coverage limits are low. Higher limits can improve protection while putting unsustainable pressure on the fund.
+
+We explored both outcomes over a twenty-year horizon across Iran's 31 provinces. The analysis covered 6,000 simulated futures, using probabilistic seismic risk and scenario assumptions. PRIM and SHAP helped identify conditions associated with important outcomes in the model.
+
+## Coverage does not imply adequacy
+
+Under the modeled baseline, the available coverage limit was estimated to represent less than ten percent of the reconstruction cost of an average unit. Approximately 79 percent of expected annual losses remained with households.
+
+Increasing coverage without providing corresponding sustainable resources raised the modeled risk of a funding shortfall over the study horizon. The baseline probability of at least one shortfall in twenty years was approximately 78.5 percent, compared with about 81.6 percent under the increased-limit scenario considered.
+
+These are results of modeled assumptions, not predictions of specific future events or guarantees of financial outcomes.
+
+## Policy levers complement each other
+
+The scenarios indicated that improving fulfillment of government funding commitments had a substantial effect on the fund's solvency. Automatic enrollment in supplementary coverage, with an opt-out, had a greater effect on household protection in the explored scenarios.
+
+This suggests that the best policy conversation is not about a single intervention. A combination of financial and participation mechanisms may address the two objectives more effectively than either acting alone.
+
+The analysis also highlighted regional differences in risk, income and expected benefits. A uniform nationwide mechanism can produce unequal outcomes if those differences are not considered.
+
+## Why engineering belongs in the policy conversation
+
+A model is useful when it clarifies the assumptions, uncertainties and tradeoffs that matter to decision-makers. It is less useful when its numerical output is mistaken for certainty.
+
+For me, this project illustrates how data engineering, simulation and interpretable machine learning can support policy design. The objective is not simply to optimize a metric. It is to understand which system conditions produce an outcome and where an intervention might change it.
+
+The results should be read within the study's assumptions and revisited as data and economic conditions change.
+
+---
+
+# Security Is Not Theater: Trust Boundaries and Honest Claims
+
+Source: https://sina.engineer/blog/security-is-not-theater/
+
+Why video protection cannot promise absolute prevention and why security should not impose needless friction on legitimate users.
+
+*Part 3: Examining Iran’s software industry. This case study is intentionally generalized. It contains no target identifiers, technical reproduction procedure or private correspondence.*
+
+A training-video service advertised extremely strong protection for its customers' content. The claim was more absolute than the architecture could reasonably support.
+
+I investigated the distinction between the advertised protection and the actual trust boundary, then privately reported the concern. The useful lesson here is not which product it was. It is what engineers and customers should understand about the promises such products make.
+
+## Define the protection goal
+
+Encrypted transport and encrypted media can protect content from some forms of unauthorized access. Digital rights management (DRM) adds mechanisms for controlling authorized playback within a particular protection environment.
+
+Neither should be represented as a promise that content can never be copied. An authorized client must ultimately be able to present the content to a viewer. The protection design can raise the effort required for misuse, limit the scope of access and support investigation, but its guarantees need a defined threat model.
+
+## User friction is not necessarily security
+
+Visible account information moving across a video can disrupt legitimate viewing. Restricting browser controls may also add friction without creating a meaningful access-control boundary.
+
+Watermarking and device or session restrictions can be appropriate parts of a layered design when their objective, privacy implications and technical limits are understood. An interface obstacle is not evidence that the underlying content is protected.
+
+## Make marketing accountable to engineering
+
+Content creators and educators may depend on the platform to protect their income. A claim of absolute prevention can cause them to make decisions based on a risk that has not actually been eliminated.
+
+A stronger professional practice is to describe controls accurately: what threats they address, what conditions they require, and what they do not prevent. When infrastructure constraints make standard controls impractical, communicate that limitation rather than presenting weaker measures as equivalent.
+
+Responsible security means protecting users and being honest about risk. It does not mean making the legitimate experience harder merely to make the system look defended.
+
+---
+
+# امنیت نمایشی، امنیت واقعی نیست
+
+Source: https://sina.engineer/blog/fa/security-is-not-theater-fa/
+
+بخش سوم آسیب‌شناسی صنعت نرم‌افزار ایران؛ درباره طراحی مرزهای اعتماد، حریم خصوصی و صداقت در وعده‌های حفاظت از محتوا.
+
+*بخش سوم مجموعه آسیب‌شناسی صنعت نرم‌افزار ایران. این مطالعه موردی به‌صورت کلی و بدون نام افراد، سازمان، نشانی سرویس یا مراحل بازتولید مسئله بیان شده است.*
+
+یک سرویس ارائه ویدیوهای آموزشی ادعای حفاظت بسیار گسترده‌ای از محتوای مشتریانش داشت. آنچه وعده داده می‌شد، از سطح حفاظتی که معماری می‌توانست ارائه کند فراتر بود. پس از بررسی این تفاوت، نگرانی را به‌صورت خصوصی مطرح کردم.
+
+درس اصلی این تجربه به یک محصول خاص محدود نیست؛ درباره مسئولیت ما در طراحی سیستم‌های امن و بیان صادقانه قابلیت‌های آن‌هاست.
+
+## مرز اعتماد کجاست؟
+
+رمزنگاری انتقال و محتوای رسانه‌ای می‌تواند در برابر انواع مشخصی از دسترسی غیرمجاز مفید باشد. سازوکارهای مدیریت حقوق دیجیتال (DRM) نیز کنترل‌های بیشتری بر پخش مجاز فراهم می‌کنند.
+
+اما هیچ‌یک به معنای تضمین مطلق عدم امکان نسخه‌برداری نیست. محتوایی که برای مشاهده در اختیار کاربر مجاز قرار می‌گیرد، نیازمند تعریف دقیق مدل تهدید و حدود تضمین‌های حفاظتی است.
+
+## ایجاد اصطکاک برای کاربر، معیار امنیت نیست
+
+نمایش مداوم اطلاعات هویتی روی محتوای آموزشی ممکن است تجربه کاربری را مختل کند. محدود کردن دسترسی به ابزارهای مرورگر نیز لزوماً معنای ایجاد یک مرز معتبر کنترل دسترسی را ندارد.
+
+واترمارک، کنترل دسترسی و محدودیت‌های نشست می‌توانند در یک طراحی لایه‌لایه مفید باشند، به شرط آنکه هدف، محدودیت‌ها و پیامدهای آن‌ها برای حریم خصوصی کاربر مشخص باشد.
+
+## صداقت در وعده‌های محصول
+
+مربیان، آموزگاران و تولیدکنندگان محتوا ممکن است مدل درآمدی خود را بر وعده‌های یک سرویس بنا کنند. زمانی که حفاظت نسبی به‌عنوان تضمین مطلق عرضه می‌شود، مشتری امکان تصمیم‌گیری آگاهانه درباره ریسک واقعی را از دست می‌دهد.
+
+اگر محدودیت‌های زیرساختی مانع استفاده از یک راهکار استاندارد هستند، باید همان محدودیت‌ها را به‌روشنی بیان کنیم. امنیت یعنی کاهش ریسک با کنترل‌های قابل ارزیابی، نه پنهان کردن ریسک با دشوار کردن استفاده درست از محصول.
+
+به باور من، کیفیت مهندسی شامل صداقت درباره چیزی است که نرم‌افزار واقعاً می‌تواند تضمین کند.
+
+---
+
+# Selective Engineering: Borrowing Capacity from the Future
+
+Source: https://sina.engineer/blog/selective-engineering/
+
+A critique of chronic delivery pressure, organizational silos and the misunderstanding of sustainable development.
+
+*Part 2: Examining Iran’s software industry. This article draws on personal experience and a reading of agile principles; it is not an empirical survey.*
+
+Organizations often advertise engineering principles selectively. Technical concepts that help a hiring process or a professional reputation are celebrated, while principles requiring difficult management decisions are treated as optional.
+
+One revealing example is the eighth principle of the Agile Manifesto: the participants in software development should be able to sustain their pace indefinitely. I am not an agile specialist, but I believe its practical meaning deserves more attention.
+
+## Pressure is not always the same
+
+Occasional peaks can be reasonable. A release or operational incident may demand focused effort for a limited period, followed by recovery. Chronic overcommitment is different. If every sprint becomes an emergency, the exception has become the operating model.
+
+The result is not just fatigue. It is the loss of the conditions necessary for good engineering: thinking carefully, testing, learning, reviewing decisions and improving architecture.
+
+## Optimize the whole system
+
+Organizational silos can produce a strange situation: one team has too much work, another must invent low-priority work, and management resists moving knowledge or capacity because existing team boundaries appear stable.
+
+Ownership matters. Disrupting domains arbitrarily also has a cost. But domain ownership should not mean that knowledge belongs exclusively to a single team or individual. Cross-team review, pairing, good documentation and carefully planned support can reduce crucial dependencies while retaining accountability.
+
+A local improvement that protects one team's metrics may be a loss for the organization as a whole.
+
+## Spare capacity is not necessarily waste
+
+In systems engineering, a service near saturation is less able to absorb unexpected demand. Human teams likewise need capacity to respond to incidents, learn and invest in future productivity. Assigning every hour may maximize a planning spreadsheet while reducing the organization's actual adaptability.
+
+A sustainable pace means setting commitments based on demonstrated capacity and revisiting them when evidence changes. It also means recognizing that a team cannot repay technical debt indefinitely without time or resources.
+
+## The cycle of apparent speed
+
+Under delivery pressure, tests, documentation and architecture improvements are often cut first. Subsequent changes then become slower and riskier. The same organization responds by demanding more speed, which removes even more opportunities to improve the system.
+
+This is an engineering problem expressed through organizational decisions, not simply a question of individual well-being.
+
+The right measure is not whether everyone is busy. It is whether the work can continue at a healthy, predictable pace while the product remains reliable and adaptable.
+
+I keep coming back to this question: are we actually moving faster, or borrowing the capacity of tomorrow to purchase today's delivery?
+
+Further reading: [Principles behind the Agile Manifesto](https://agilemanifesto.org/principles.html).
+
+---
+
+# مهندسی نرم‌افزار گزینشی: توسعه پایدار و ظرفیت آینده
+
+Source: https://sina.engineer/blog/fa/selective-engineering-fa/
+
+بخش دوم آسیب‌شناسی صنعت نرم‌افزار ایران؛ درباره مدیریت ظرفیت، سیلوهای سازمانی، فرسودگی و اصل توسعه پایدار.
+
+*بخش دوم مجموعه آسیب‌شناسی صنعت نرم‌افزار ایران. این نوشته نتیجه تأمل و تجربه شخصی من است و قرار نیست آن را به تمام سازمان‌ها تعمیم بدهم.*
+
+وقتی بخشی از اصول مهندسی را به‌دلیل ارزش حرفه‌ای و جایگاه اجتماعی آن‌ جدی می‌گیریم اما بخش‌هایی را که نیازمند تغییر تصمیم‌های مدیریتی هستند نادیده می‌گذاریم، با نوعی مهندسی گزینشی روبه‌رو هستیم.
+
+اصل هشتم مانیفست اجایل به توسعه پایدار و حفظ سرعت کاری قابل‌تداوم می‌پردازد. من خودم را متخصص اجایل نمی‌دانم، اما معتقدم تفاوت زیادی میان دانستن یک اصل و پایبندی واقعی به آن وجود دارد.
+
+## فشار کاری مقطعی یا فرسودگی مزمن؟
+
+ممکن است یک انتشار مهم یا حادثه عملیاتی نیازمند تلاش بیشتر برای مدتی محدود باشد. تفاوت اساسی میان این وضعیت و محیطی وجود دارد که در آن فشار و اضافه‌کاری به روش دائمی تحویل تبدیل شده‌اند.
+
+در وضعیت دوم، تیم زمان فکر کردن، یادگیری، بازآرایی کد و پیشگیری از خطا را از دست می‌دهد. افزایش ساعت کاری لزوماً به افزایش بلندمدت ظرفیت مهندسی منجر نمی‌شود.
+
+## مدیریت ظرفیت در سطح سازمان
+
+گاهی تیمی زیر فشار شدید قرار دارد و هم‌زمان تیم دیگری برای پر کردن ظرفیت خود به وظایف کم‌اهمیت مشغول است. ساختار تیم‌ها و مسئولیت تخصصی آن‌ها ارزشمند است، اما ثبات ظاهری نباید مانع همکاری هدفمند میان تیم‌ها شود.
+
+انحصار دانش را نباید با مالکیت مسئولیت اشتباه گرفت. بازبینی مشترک، مستندسازی تصمیم‌ها، برنامه‌نویسی دونفره و انتقال دانش می‌توانند وابستگی خطرناک به افراد و تیم‌های خاص را کاهش دهند.
+
+البته انتقال افراد بدون برنامه هم هزینه دارد. هدف جابه‌جایی تصادفی نیست؛ هدف بهینه‌سازی کل سیستم و حفظ انعطاف در شرایط متغیر است.
+
+## ظرفیت آزاد اتلاف منابع نیست
+
+سیستمی که ظرفیتش همیشه کاملاً مصرف شده باشد، امکان کمی برای جذب تقاضای پیش‌بینی‌نشده دارد. در تیم‌های انسانی نیز فرصت یادگیری، استراحت، پاسخ به رخدادها و اصلاح ساختار فنی ضروری است.
+
+برنامه‌ریزی مبتنی بر ظرفیت مشاهده‌شده و بازبینی تعهدات با توجه به نتیجه چرخه پیشین، از تکرار برنامه‌های غیرواقعی جلوگیری می‌کند.
+
+## چرخه معیوب سرعت ظاهری
+
+حذف تست، بازبینی، مستندسازی و بهبود معماری ممکن است در کوتاه‌مدت چند قابلیت بیشتر تولید کند. اما در چرخه‌های بعدی، پیچیدگی و وابستگی‌ها هزینه هر تغییر را افزایش می‌دهند. سازمان برای جبران سرعت از‌دست‌رفته فشار بیشتری وارد می‌کند و همان امکاناتی که برای بازسازی ظرفیت نیاز است، دوباره حذف می‌شوند.
+
+توسعه پایدار صرفاً توصیه‌ای اخلاقی درباره مهربانی با مهندسان نیست؛ بخشی از طراحی یک سیستم مهندسی بادوام و قابل پیش‌بینی است.
+
+در نهایت باید از خودمان بپرسیم: آیا واقعاً سریع‌تر شده‌ایم، یا فقط داریم ظرفیت انسانی و فنی آینده را خرج تحویل امروز می‌کنیم؟
+
+برای مطالعه بیشتر: [اصول مانیفست اجایل](https://agilemanifesto.org/principles.html).
+
+---
+
+# The Accountability Gap in Software Engineering
+
+Source: https://sina.engineer/blog/accountability-in-software/
+
+When engineering principles are celebrated but teams are denied the time, authority and resources to practice them.
+
+*Part 1: Examining Iran’s software industry. This is a reflection on recurring patterns from my own professional experience, not a statistical claim about every organization. Examples have been generalized.*
+
+We teach software engineers to care about maintainability, performance, architecture, testability and resilience. We ask about these ideas in interviews and describe them in professional writing.
+
+Then, in many real organizations, delivery becomes the only visible measure of success.
+
+This is not necessarily a failure of technical knowledge. It is a gap between the profession's stated principles and how an organization rewards decisions.
+
+## An estimate is not a unilateral commitment
+
+An estimate represents work under assumptions. Coordination, dependencies, delayed decisions, code reviews, development environments and deployment constraints all affect the result. Treating a developer's estimate as a promise independent of those conditions turns uncertainty into individual blame.
+
+A better estimate records the assumptions, distinguishes engineering work from waiting time and changes when the circumstances change. Management is part of the delivery system, not an observer outside it.
+
+## When temporary fixes become permanent
+
+Sometimes a workaround is the most responsible decision. A gradual migration can reduce disruption, and a carefully scoped feature might be worth delivering before every underlying problem has been resolved.
+
+But the viability of a temporary approach depends on ownership, resources, exit criteria and a plan. Without them, the word "temporary" merely conceals an open-ended cost.
+
+In event-driven software, a similar problem arises when teams adopt the architectural vocabulary but postpone message ordering, retries, deduplication, contract changes and recovery. Those are not optional decorative features. They are part of making the design reliable.
+
+## Who pays for the speed?
+
+When an organization reports features and deadlines without tracking reliability, maintenance and team capacity, it does not eliminate the cost of its decisions. It transfers it.
+
+Users experience poor performance and unstable behavior. Engineers inherit more complexity and the pressure of accepting decisions they believe will fail. Future teams must spend resources reconstructing why the system works the way it does.
+
+I have found the friction especially difficult when responsibility for quality remains with engineers but authority and time to protect that quality do not.
+
+## Leadership owns the tradeoff
+
+Business priorities and engineering constraints are not enemies. A responsible engineering leader should make the cost of a decision visible, protect the team's long-term capacity and explain what risk is being accepted.
+
+We need to discuss decisions in terms of actual consequences: What will be deferred? Who owns the debt? What conditions make the choice unacceptable? How will we know whether the product and team can sustain this pace?
+
+Engineering integrity is not claiming that every decision is ideal. It is being honest about the decisions we make and remaining accountable for their effects.
+
+---
+
+# شکاف پاسخ‌گویی در مهندسی نرم‌افزار
+
+Source: https://sina.engineer/blog/fa/accountability-in-software-fa/
+
+آسیب‌شناسی صنعت نرم‌افزار ایران؛ وقتی اصول مهندسی در گفتار ارزشمندند اما در تصمیم‌های سازمانی نادیده گرفته می‌شوند.
+
+*بخش اول مجموعه آسیب‌شناسی صنعت نرم‌افزار ایران. این نوشته حاصل تجربه و تأمل شخصی من است، نه پژوهشی آماری درباره تمام سازمان‌ها. نمونه‌ها به‌صورت کلی بیان شده‌اند.*
+
+درباره معماری، تست‌پذیری، نگهداشت‌پذیری و عملکرد نرم‌افزار می‌خوانیم، آموزش می‌دهیم و در مصاحبه‌های استخدامی سؤال می‌پرسیم. اما در محیط بعضی از سازمان‌ها، تنها چیزی که به‌وضوح اندازه‌گیری می‌شود، تعداد قابلیت‌های تحویل‌شده و موعدهای رعایت‌شده است.
+
+مسئله لزوماً ناآگاهی از مهندسی نیست؛ گاهی شکاف میان اصولی است که سازمان از آن‌ها دفاع می‌کند و رفتارهایی که در عمل پاداش می‌دهد.
+
+## تخمین، تعهد یک‌طرفه نیست
+
+زمان انجام یک کار به پیچیدگی فنی آن محدود نیست. وابستگی‌های بین‌تیمی، تأخیر در تصمیم‌گیری، محیط توسعه و استقرار، بازبینی کد و تغییر اولویت‌ها بر زمان تحویل اثر می‌گذارند.
+
+وقتی تخمین توسعه‌دهنده بدون توجه به این شرایط به‌عنوان تعهد قطعی تفسیر می‌شود، سازمان هزینه اصطکاک‌های خودش را به یک فرد منتقل می‌کند. تخمین بهتر، فرضیات و وابستگی‌ها را روشن می‌کند و با تغییر شرایط، قابل بازبینی است.
+
+## وقتی راه‌حل موقت دائمی می‌شود
+
+هیچ مهندسی همیشه امکان انتخاب راه‌حل ایده‌آل را ندارد. مهاجرت تدریجی یا یک راه‌حل واسط می‌تواند انتخابی مسئولانه باشد. اما موقتی بودن یک تصمیم به مالک مشخص، زمان و منابع واقعی، معیار خروج و برنامه اصلاح وابسته است.
+
+اگر این پیش‌شرط‌ها وجود نداشته باشند، استفاده از واژه‌هایی مانند مهاجرت تدریجی صرفاً مسئله را به آینده منتقل می‌کند. در معماری رویدادمحور نیز تکرار پیام، ترتیب پردازش، تلاش مجدد، نسخه‌بندی قراردادها و بازیابی، جزئی از قابلیت اتکای سیستم هستند؛ نه کارهایی تزئینی که همیشه بتوان به بعد موکول کرد.
+
+## هزینه سرعت ظاهری را چه کسی می‌پردازد؟
+
+وقتی کیفیت در گزارش‌های عملکرد دیده نمی‌شود، هزینه آن از بین نمی‌رود. کاربران با تجربه ضعیف و خطاها مواجه می‌شوند. تیم‌های مهندسی پیچیدگی انباشته را به دوش می‌کشند. توسعه‌دهنده‌ای که مسئول کیفیت است اما اختیار و فرصت محافظت از آن را ندارد، به‌تدریج با تعارض حرفه‌ای و فرسودگی روبه‌رو می‌شود.
+
+این شکاف برای من از دشوارترین بخش‌های کار در محیط‌های پرفشار بوده است.
+
+## مسئولیت رهبری فنی
+
+مدیریت مهندسی باید فشار کسب‌وکار را مدیریت کند، نه اینکه آن را بدون ملاحظه به توسعه‌دهندگان منتقل کند. تصمیم به تعویق یک اصلاح ممکن است منطقی باشد، به شرط آنکه هزینه آن شفاف، مالکیتش مشخص و حدود ریسک آن قابل دفاع باشد.
+
+کیفیت نرم‌افزار باید در زمان، منابع، فرآیند تصمیم‌گیری و معیارهای عملکرد سازمان دیده شود؛ نه فقط در ادبیات مدیریتی آن.
+
+مهندسی مسئولانه یعنی پذیرش پیامدِ تصمیم‌ها، حتی وقتی انتخاب راه‌حل کامل امکان‌پذیر نیست.
+
+---
+
+# Psychological Safety Is a Reliability Concern
+
+Source: https://sina.engineer/blog/psychological-safety/
+
+Why teams need ways to challenge designs and surface risks before release, and how engineering leaders can act on feedback.
+
+When a system fails, the technical defect is often the easiest part to describe. The harder question is whether the organization had enough information to prevent the failure and what happened when someone tried to surface that information.
+
+In teams I have worked with, the quality of engineering has often depended on whether people could openly challenge a plan, ask for a second opinion and admit uncertainty without being treated as an obstacle.
+
+## Silence is not agreement
+
+A design review in which nobody raises a concern may indicate alignment. It may also indicate that raising concerns carries too much personal cost.
+
+The result looks similar in a meeting. It is very different in production.
+
+Psychological safety is not freedom from accountability. It is the ability to share relevant evidence, including evidence that contradicts a senior decision, while remaining accountable for the quality of one's work.
+
+## Make dissent actionable
+
+It is insufficient to say that everyone is free to speak. A team needs practical ways to turn disagreement into decisions:
+
+- Record the risk, the assumption behind it and the available evidence.
+- Give someone responsibility for investigating the concern.
+- Establish release criteria and a route for escalating serious issues.
+- Explain the decision and what would lead the team to revisit it.
+- Treat incident reviews as opportunities to improve system conditions rather than assign personal blame.
+
+This approach places responsibility where it belongs. Engineers need the courage and humility to surface risk. Leaders need to create the conditions under which it can be addressed.
+
+## High standards and safety belong together
+
+A healthy engineering culture can be demanding. It can expect careful work, reproducible tests and defensible decisions. What it cannot afford is a system in which preserving appearances takes precedence over exposing uncertainty.
+
+If speaking up requires risking one's reputation or job, the risk is not eliminated. It becomes less visible.
+
+Software reliability is partly an organizational property. The people who maintain the system must be able to tell each other when something is wrong.
+
+---
+
+# Engineering Judgment in the Age of AI
+
+Source: https://sina.engineer/blog/engineering-judgment-ai/
+
+What my civil engineering background taught me about safety, rough bounds, standards and responsible AI-assisted software engineering.
+
+My first degree was in civil engineering. That background has been one of the most valuable parts of my software career, not because the disciplines share identical methods, but because both require judgment under uncertainty.
+
+A calculation can be perfectly performed and still answer the wrong question. An implementation can pass its tests and still violate a critical system boundary.
+
+## The rough-bound check
+
+As a student, I saw instructors reject an elaborate calculation almost immediately, long before they had computed the precise result. They knew the physical scale of the problem well enough to recognize an implausible answer.
+
+I think of this often when reviewing software. If a financial operation is unexpectedly expensive, if a database query appears to need every row, or if a proposed authorization flow exposes material that belongs behind an access boundary, I want to understand the limits before trusting the apparent result.
+
+A useful engineering question is: *What would make this answer impossible or unacceptable?*
+
+## Standards need a context
+
+Civil engineering competitions also taught me that constraints matter. Designing for a controlled, single-load test is different from designing a structure exposed to repeated and unpredictable loading over its lifetime. An optimization appropriate in one context may be unacceptable in another.
+
+Software presents similar choices. A transient cache can make one workload faster but introduce unacceptable staleness in another. A general design rule can clarify most cases while obscuring the particular risk we actually face.
+
+## Boundaries still matter
+
+In software reviews, I have raised concerns about putting sensitive application state into shareable URLs and moving protected configuration into a public-serving layer. Both proposals can appear reasonable from a narrow implementation perspective. The judgment lies in recognizing the privacy and access-control implications before the change ships.
+
+I prefer to name the trust boundary, identify the sensitive data and consider ways the system might behave under unintended use. Then I can evaluate the proposed design against those conditions instead of relying on an appealing implementation.
+
+## AI is a powerful accelerator
+
+AI-assisted development changes the speed of tactical execution. It does not remove the need to reason about business rules, safety limits, failure modes, operational costs or user trust.
+
+I use AI as a tool that can help explore alternatives and build implementations. I still need to decide what a successful result means, what evidence is sufficient, and which constraints cannot be sacrificed.
+
+That is why engineering judgment matters more as implementation gets easier. Our tools can accelerate our decisions, but we remain accountable for the consequences.
+
+---
+
+# Technology and Insurance Resilience Under Constraints
+
+Source: https://sina.engineer/blog/technology-insurance-resilience/
+
+What research on technology and insurance resilience suggests about the cost of substitution, data quality and durable financial capacity.
+
+Insurance is a useful test of whether a technical solution addresses the actual problem. A platform can remain operational while the capacity to absorb risk deteriorates. Payments can continue to settle while their costs increase. Data models can be deployed while their reliability declines.
+
+In a comparative research project examining experiences in Russia and China, I explored the role of emerging technologies in insurance resilience under restricted international access. The research was recognized at an insurance and development conference.
+
+## Substitution has a cost
+
+Building domestic payment infrastructure or replacing inaccessible technology is sometimes necessary. But availability is not equivalent to functional parity. A substitute may preserve a transaction pathway while adding operational expense, reducing interoperability or requiring substantial investment in specialized skills.
+
+The scenarios examined suggested that replacing established tools with less mature alternatives can affect data quality and model accuracy. The specific magnitude depends on the assumptions, implementation and available data. The engineering task is to measure that gap rather than presume it away.
+
+## Technology is not capital
+
+International reinsurance distributes large and rare risks across financial capacity and trusted counterparties. A new platform, better analytics or more efficient settlement cannot by itself replace that capacity. Regional or public arrangements may still be necessary.
+
+This distinction is important for engineers as well as policy makers. Reliability of the information system and solvency of the underlying insurance mechanism are different properties.
+
+## Privacy-preserving collaboration
+
+Federated learning is one candidate for institutions that need to collaborate on model training without centralizing all their raw records. Other cryptographic techniques can reduce exposure but increase the computational burden. Neither technology removes the need to examine governance, threat models, permissions, operational costs and the quality of the data being modeled.
+
+## A strategic engineering perspective
+
+The practical lesson is to evaluate technology as part of the wider institutional system. We need clear objectives, measured alternatives, investment over time and mechanisms for independent verification. A locally available tool can be an invaluable part of resilience; it should not be mistaken for resilience itself.
+
+This work motivated further interest in insurance risk, data engineering and decision-support systems.
+
+---
+
+# Scaling the Frontend: A Micro-Frontends Journey
+
+Source: https://sina.engineer/blog/scaling-frontends-with-microfrontends/
+
+Architecture, independent delivery and the organizational tradeoffs behind scaling a frontend platform with Module Federation.
+
+I recently had the opportunity to share lessons from designing and implementing a micro-frontend platform in an internal engineering talk. The most interesting part was not the mechanism for loading remote JavaScript. It was deciding which problems a distributed frontend should actually solve.
+
+## When a monolith becomes an organizational bottleneck
+
+A large application is not automatically a bad application. A well-structured modular monolith can offer simple releases, coherent testing and predictable performance. The tension emerges when multiple teams need to change distinct business areas but every release requires the same schedule, shared approval chain and coordinated integration.
+
+If those constraints are organizational rather than technical, breaking a bundle into smaller bundles will not be sufficient. Independently evolving product domains need clear ownership and meaningful deployment boundaries.
+
+## Why Module Federation
+
+In our platform, Module Federation provided a way for separate builds to expose modules that a host could load dynamically. We built around domain boundaries, shared TypeScript contracts and common interface patterns. This helped teams work in parallel and release their features independently.
+
+The architecture needs a host that can continue to serve a useful experience when a remote is unavailable. It also needs a clear strategy for incompatible contract changes, duplicated dependencies, shared library versions and cache invalidation. An error in one remote should not become an unexplained failure of the entire host.
+
+The platform covered more than twelve applications. The broader initiative recorded a 38% improvement in delivery speed. That outcome reflects broader architecture and delivery changes, not a benchmark for Module Federation in isolation.
+
+## What autonomy costs
+
+Decentralization creates new coordination obligations:
+
+- define what is genuinely shared, and who governs its changes;
+- make integration contracts testable in CI;
+- track the host and remote versions that reach production;
+- measure real user experience and restore functionality during failures;
+- maintain a design language without making every product release depend on a single fragile remote.
+
+These obligations are easy to understate during a rollout. The health of the new architecture must be evaluated using actual release friction, incident recovery time and product performance, not the number of remote applications.
+
+## Architecture reflects communication
+
+An application boundary can reinforce a team boundary. Conversely, if teams still need permission from several groups to make a local change, a more distributed runtime may simply mirror that bottleneck in a more complicated form.
+
+My takeaway is to begin with the desired ownership and delivery model. Introduce runtime distribution when it solves a real problem, and retain the simplicity of a monolith when it does not.
+
+This article introduces a series on independently deployed frontends. Subsequent notes will explore contracts, failures, shared design systems and the less visible integration problems.
+
+---
+
+# DRY Is About Knowledge, Not Repeated Lines
+
+Source: https://sina.engineer/blog/dry-is-about-knowledge/
+
+Knowing when not to abstract is as valuable as knowing when to recognize a shared rule.
+
+One of my most influential engineering reads has been *The Pragmatic Programmer*. Its discussion of duplication challenges an attractive but incomplete idea: that every repeated implementation is necessarily a design problem.
+
+The point of DRY (Don't Repeat Yourself) is not to minimize the number of visually similar lines at all costs. It is to avoid having multiple independent representations of the same knowledge.
+
+## A difference in responsibility
+
+Consider a system with a minimum account balance and a minimum purchase amount. Today both might be checked against zero. Tomorrow the account may require a reserve while purchases follow a payment-provider policy. If the two rules were merged merely because their initial expressions were identical, we would make independent business concepts depend on each other.
+
+By contrast, if several purchase operations implement the same minimum purchase rule separately, there is a legitimate reason to centralize that rule. A business-policy change should have one authoritative place to occur.
+
+## An abstraction must justify itself
+
+Before extracting a shared module, I ask:
+
+- Do these callers represent the same business decision, or do they happen to have similar code today?
+- Should a change in one necessarily change the others?
+- Does the proposed name describe stable knowledge, or merely summarize an implementation?
+- Who owns the resulting dependency and how will it evolve?
+
+Sometimes two small functions are easier to maintain than a shared abstraction with branching behavior. Sometimes a domain rule absolutely needs one authoritative implementation. The decision depends on the system, the expected changes and ownership.
+
+Patterns, principles and metrics are tools for thinking. None substitutes for understanding the domain. Knowing when to avoid a pattern deserves just as much attention as knowing how to implement it.
+
+*Reading note: this article reflects on the distinction discussed in the book's chapter on pragmatic approaches; the example here is original.*
+
+---
+
+# Making Room to Learn
+
+Source: https://sina.engineer/blog/practice-and-open-mindedness/
+
+A reflection on the familiar Zen teaching about the full cup and what it means to practice with curiosity.
+
+There is a familiar Zen teaching about a visitor who comes to discuss a subject he already believes he understands. A teacher keeps pouring tea into a full cup until the visitor objects. The point is simple: we cannot take in a different perspective if we have made no room for one.
+
+I return to that image whenever I find myself too attached to what I already know.
+
+## Expertise and the willingness to listen
+
+Experience is valuable. It helps us anticipate problems, recognize patterns and make decisions when time is limited. But the same experience can become a barrier when it makes us confident that an explanation must be wrong before we have heard it.
+
+Martial arts offer an immediate lesson in this. Knowing the name of a technique does not mean I understand its mechanics. A small adjustment in direction or attention can change the entire movement. The important response is not to defend my previous understanding; it is to notice the difference and investigate it.
+
+## An engineering practice
+
+I try to bring the same attitude to technical discussions. When someone proposes a different architecture, the worthwhile question is what they see that I might have missed. Asking that question does not require surrendering professional judgment. It gives that judgment better information.
+
+A beginner's curiosity and an experienced practitioner's discipline are not opposites. The most useful expertise is expertise that remains open to correction.
+
+There is always more room to learn, provided I make room for it.

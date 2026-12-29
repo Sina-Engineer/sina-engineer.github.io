@@ -1,0 +1,44 @@
+# Sina.engineer
+
+> Sina Lou — software engineering, martial arts, and thoughtful design.
+
+## About and navigation
+
+- [Home](https://sina.engineer/): About Sina and featured writing.
+- [Engineer](https://sina.engineer/engineer/): Software engineering and technical examples.
+- [Martial Artist](https://sina.engineer/martial-artist/): Aikido and martial arts perspective.
+- [About](https://sina.engineer/about/): Background and work.
+- [دربارهٔ من](https://sina.engineer/about/fa/): پیشینهٔ حرفه‌ای و فعالیت‌ها.
+- [Résumé summary](https://sina.engineer/about/resume/summary/): Public qualifications, areas of expertise and research.
+- [خلاصهٔ رزومه](https://sina.engineer/about/resume/summary/fa/): سوابق، تخصص‌ها و پژوهش‌ها.
+- [Blog](https://sina.engineer/blog/): Published English articles.
+- [Persian essays](https://sina.engineer/blog/fa/): Published Persian articles.
+
+## Published engineering articles
+
+- [Modeling Earthquake Insurance Coverage Under Uncertainty](https://sina.engineer/blog/earthquake-insurance-risk.md): Using scenario modeling and interpretable machine learning to explore financial resilience, household coverage and policy decisions.
+- [Security Is Not Theater: Trust Boundaries and Honest Claims](https://sina.engineer/blog/security-is-not-theater.md): Why video protection cannot promise absolute prevention and why security should not impose needless friction on legitimate users.
+- [Selective Engineering: Borrowing Capacity from the Future](https://sina.engineer/blog/selective-engineering.md): A critique of chronic delivery pressure, organizational silos and the misunderstanding of sustainable development.
+- [The Accountability Gap in Software Engineering](https://sina.engineer/blog/accountability-in-software.md): When engineering principles are celebrated but teams are denied the time, authority and resources to practice them.
+- [Psychological Safety Is a Reliability Concern](https://sina.engineer/blog/psychological-safety.md): Why teams need ways to challenge designs and surface risks before release, and how engineering leaders can act on feedback.
+- [Engineering Judgment in the Age of AI](https://sina.engineer/blog/engineering-judgment-ai.md): What my civil engineering background taught me about safety, rough bounds, standards and responsible AI-assisted software engineering.
+- [Technology and Insurance Resilience Under Constraints](https://sina.engineer/blog/technology-insurance-resilience.md): What research on technology and insurance resilience suggests about the cost of substitution, data quality and durable financial capacity.
+- [Scaling the Frontend: A Micro-Frontends Journey](https://sina.engineer/blog/scaling-frontends-with-microfrontends.md): Architecture, independent delivery and the organizational tradeoffs behind scaling a frontend platform with Module Federation.
+- [DRY Is About Knowledge, Not Repeated Lines](https://sina.engineer/blog/dry-is-about-knowledge.md): Knowing when not to abstract is as valuable as knowing when to recognize a shared rule.
+
+## Persian articles
+
+- [امنیت نمایشی، امنیت واقعی نیست](https://sina.engineer/blog/fa/security-is-not-theater-fa.md): بخش سوم آسیب‌شناسی صنعت نرم‌افزار ایران؛ درباره طراحی مرزهای اعتماد، حریم خصوصی و صداقت در وعده‌های حفاظت از محتوا.
+- [مهندسی نرم‌افزار گزینشی: توسعه پایدار و ظرفیت آینده](https://sina.engineer/blog/fa/selective-engineering-fa.md): بخش دوم آسیب‌شناسی صنعت نرم‌افزار ایران؛ درباره مدیریت ظرفیت، سیلوهای سازمانی، فرسودگی و اصل توسعه پایدار.
+- [شکاف پاسخ‌گویی در مهندسی نرم‌افزار](https://sina.engineer/blog/fa/accountability-in-software-fa.md): آسیب‌شناسی صنعت نرم‌افزار ایران؛ وقتی اصول مهندسی در گفتار ارزشمندند اما در تصمیم‌های سازمانی نادیده گرفته می‌شوند.
+
+## Article series
+
+- [Insurance technology and risk research](https://sina.engineer/blog/series/insurance-research/)
+- [Examining Iran’s software industry](https://sina.engineer/blog/series/iranian-software-industry/)
+- [The micro-frontends journey](https://sina.engineer/blog/series/microfrontends-journey/)
+- [آسیب‌شناسی صنعت نرم‌افزار ایران](https://sina.engineer/blog/fa/series/iranian-software-industry/)
+
+## Published martial arts articles
+
+- [Making Room to Learn](https://sina.engineer/blog/practice-and-open-mindedness.md): A reflection on the familiar Zen teaching about the full cup and what it means to practice with curiosity.

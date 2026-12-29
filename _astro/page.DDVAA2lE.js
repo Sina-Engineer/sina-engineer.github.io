@@ -1,0 +1,1 @@
+import{t as e}from"./prefetch.Cb7zDXjd.js";e();
